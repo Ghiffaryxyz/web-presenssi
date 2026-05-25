@@ -1,0 +1,11 @@
+# Requirements untuk Sistem Presensi Berbasis Deteksi Wajah
+# Install dengan: pip install -r requirements.txt
+
+streamlit>=1.28.0
+ultralytics>=8.0.0
+deepface>=0.0.79
+opencv-python>=4.8.0
+numpy>=1.24.0
+pandas>=2.0.0
+tf-keras>=2.16.0
+tensorflow>=2.16.0
